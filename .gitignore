@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/hnstv.db
+data/.secret_key
+data/*.tmp
+
+# Android app — build ki temporary files
+android-app/build/
+android-app/HNS-TV.apk
+# APK sign karne ki key: GitHub par upload na karein, magar apne paas sambhaal kar rakhein!
+android-app/hnstv.keystore
+*.idsig
